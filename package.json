@@ -1,0 +1,17 @@
+ 
+{
+  "name": "controle-estoque",
+  "version": "1.0.0",
+  "description": "Controle de movimentacao de estoque",
+  "main": "Index.js",
+  "scripts": {
+    "start": "node Index.js",
+    "dev": "nodemon Index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
